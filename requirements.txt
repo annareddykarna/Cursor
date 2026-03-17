@@ -1,0 +1,9 @@
+PyYAML>=6.0
+Flask>=3.0
+opensearch-py>=2.0
+python-dotenv>=1.0
+kubernetes>=28.0
+twilio>=9.0
+openai>=1.0
+requests>=2.31
+slack-sdk>=3.27
